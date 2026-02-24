@@ -4,7 +4,7 @@
 
 ------------------------------------------------------------------------
 
-## 1️⃣ Background Location (Android 11--14)
+## 1️ Background Location (Android 11--14)
 
 To implement continuous driver tracking every \~15 seconds for 8+ hours,
 I would use a **Foreground Service** with `serviceType="location"`
@@ -58,7 +58,7 @@ Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS)
 
 ------------------------------------------------------------------------
 
-## 2️⃣ Offline Sync using Realm
+## 2️ Offline Sync using Realm
 
 If a driver is offline for 2 hours, all events would be stored locally
 using Realm with a UUID primary key and `synced` flag.
@@ -90,7 +90,7 @@ duplicate inserts.
 
 ------------------------------------------------------------------------
 
-## 3️⃣ BLE / OEM SDK Integration
+## 3️ BLE / OEM SDK Integration
 
 I isolate SDK logic using Clean Architecture principles.
 
@@ -118,7 +118,7 @@ maintainability and testability.
 
 ------------------------------------------------------------------------
 
-## 4️⃣ High Scan Throughput (20+ scans/sec)
+## 4️ High Scan Throughput (20+ scans/sec)
 
 Processing must never occur on the main thread. I would use:
 
@@ -146,7 +146,7 @@ API calls are batched instead of one request per scan.
 
 ------------------------------------------------------------------------
 
-## 5️⃣ Multi-App Architecture
+## 5️ Multi-App Architecture
 
 I would maintain separate app modules (Driver, Merchant, Warehouse,
 Customer) with shared core modules for: - Networking - Database - Common
@@ -160,7 +160,7 @@ improves scalability.
 
 ------------------------------------------------------------------------
 
-## 6️⃣ Security
+## 6️ Security
 
 ### API Token Storage:
 
@@ -183,7 +183,7 @@ The encryption key is stored securely in Android Keystore.
 
 ------------------------------------------------------------------------
 
-## 7️⃣ OEM Issue Debugging
+## 7️ OEM Issue Debugging
 
 If location works on Samsung but fails on Xiaomi:
 
@@ -205,3 +205,12 @@ If location works on Samsung but fails on Xiaomi:
 6.  Manually whitelist app in MIUI battery settings.
 
 In most cases, Xiaomi battery restrictions are the root cause.
+
+
+
+## MapMetrics Project 
+
+1 - In this Project i have worked on same scenerios for users
+
+```https://play.google.com/store/apps/details?id=org.mapmetrics.mapmetrics&hl=en```
+
